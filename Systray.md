@@ -1,0 +1,3 @@
+_Refernce: [systray](https://www.odoo.com/documentation/12.0/reference/javascript_reference.html#systray)_
+
+[Systray](https://github.com/nni-odoo/howtos/blob/a43bc7255d51c7aa9bcdd57e14a80194b98bd56e/awesome_tshirt/static/src/js/quick_order_navigation.js#L5) is to be imported and later on [push the widget](https://github.com/nni-odoo/howtos/blob/a43bc7255d51c7aa9bcdd57e14a80194b98bd56e/awesome_tshirt/static/src/js/quick_order_navigation.js#L41) to the systray menu.
