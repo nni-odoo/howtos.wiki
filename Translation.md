@@ -1,0 +1,1 @@
+_References: [Translation](https://www.odoo.com/documentation/12.0/reference/translations.html), and [Translation Usage](https://www.odoo.com/documentation/12.0/reference/javascript_reference.html#translation-management).
