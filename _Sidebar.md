@@ -9,3 +9,4 @@
     * [Access Rights and Security](https://github.com/nni-odoo/howtos/wiki/Access-Rights)
     * [Reports](https://github.com/nni-odoo/howtos/wiki/Reports)
     * [Controllers](https://github.com/nni-odoo/howtos/wiki/Controllers)
+* [Frontend](https://github.com/nni-odoo/howtos/wiki/Front-end)
