@@ -1,4 +1,4 @@
-_References: [do_action](https://github.com/odoo/odoo/blob/9393a0eba88cad6184b5255a11f6a5a2996528cc/addons/web/static/src/js/core/service_mixins.js#L187), [another do_action](https://github.com/odoo/odoo/blob/9393a0eba88cad6184b5255a11f6a5a2996528cc/addons/web/static/src/js/tools/debug_manager.js#L285), [res_partner action](https://github.com/odoo/odoo/blob/a0ff2966b6db4e652fdc19a2f792af8cf3e5ce69/odoo/addons/base/views/res_partner_views.xml#L585).
+_References: [do_action](https://github.com/odoo/odoo/blob/9393a0eba88cad6184b5255a11f6a5a2996528cc/addons/web/static/src/js/core/service_mixins.js#L187), [another do_action](https://github.com/odoo/odoo/blob/9393a0eba88cad6184b5255a11f6a5a2996528cc/addons/web/static/src/js/tools/debug_manager.js#L285), [res_partner action](https://github.com/odoo/odoo/blob/a0ff2966b6db4e652fdc19a2f792af8cf3e5ce69/odoo/addons/base/views/res_partner_views.xml#L585)._
 
 
 ## Adding some actions to buttons
