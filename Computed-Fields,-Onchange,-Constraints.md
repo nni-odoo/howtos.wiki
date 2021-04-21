@@ -1,6 +1,5 @@
 _References: [Computed Fields](https://www.odoo.com/documentation/13.0/reference/orm.html#computed-fields), [Depends](https://www.odoo.com/documentation/13.0/reference/orm.html#odoo.api.depends), [Onchange](https://www.odoo.com/documentation/13.0/reference/orm.html#odoo.api.onchange), [Constraints](https://www.odoo.com/documentation/13.0/howtos/backend.html#model-constraints), [API Constrains](https://www.odoo.com/documentation/13.0/reference/orm.html#odoo.api.constrains), [SQL Constraint](https://www.odoo.com/documentation/13.0/reference/orm.html#odoo.models.Model._sql_constraints), [Default](https://www.odoo.com/documentation/13.0/reference/orm.html#odoo.fields.Field)_
 
-## Computed Fields and Depends
 
 These fields are computed first before it is filled in. Declare the [compute="" for Fields](https://github.com/nni-odoo/howtos/blob/abc574a6c58c1eeee41bc73af34fd199f2f46ba4/openacademy/models/course.py#L16) and [create a function](https://github.com/nni-odoo/howtos/blob/abc574a6c58c1eeee41bc73af34fd199f2f46ba4/openacademy/models/course.py#L38-L40) for it. If any function depends on other fields, use the [@api.depends](https://github.com/nni-odoo/howtos/blob/abc574a6c58c1eeee41bc73af34fd199f2f46ba4/openacademy/models/course.py#L38). 
 
