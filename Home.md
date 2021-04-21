@@ -1,0 +1,3 @@
+# Howtos
+
+This page involves a quick summary and Getters for code example information and some examples to materials of the [technical training](https://github.com/odoo/enterprise/wiki/Welcome). The explanation will be split into two parts [Backend](https://www.odoo.com/slides/technical-training-backend-development-41) and [Frontend](https://github.com/odoo/technical-training/tree/1e47c77020d63511687d68b1a6c74b88cd3e7ab2)
