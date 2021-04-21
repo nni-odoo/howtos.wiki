@@ -5,3 +5,5 @@ Preparing an extended view. Take an existing view and [extend it](https://github
 ## Edit existing
 
 If there is an existing field widget, we can [modify](https://www.odoo.com/documentation/12.0/reference/javascript_cheatsheet.html#modifying-an-existing-field-widget) it in place.
+
+Once added to field registry, you can refer it to fields inside the [field element](https://github.com/nni-odoo/howtos/blob/a43bc7255d51c7aa9bcdd57e14a80194b98bd56e/awesome_tshirt/views/awesome_tshirt_views.xml#L21).
